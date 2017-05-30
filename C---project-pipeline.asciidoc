@@ -8,7 +8,7 @@ Since we have had the excellent result in Matlab group, while we hope improve th
 . Find each image's neighbour according to distance matrix(Done)
 * With neighbour's of each image, we can store images pairs index. 
 . Feature point extraction(Done)
-* For feature extraction, we will use SIFT algorithm, which returns the feature points between one image pair.
+* For feature extraction, we use SIFT algorithm, which returns the feature points between one image pair.
 . Match the descriptor and apply Ransac algorithm to remove outliers(Done)
 * After deriving feature point, we build descriptors to represent these feature points, matching descriptors between each image pair. Moreover, we will use Ransac method so as to remove the bad matching pairs. 
 . Find the homograph matrix between each image and reference image and apply these homograph matrix to each image to get wrapped image(Done)
