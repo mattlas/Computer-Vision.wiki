@@ -3,12 +3,12 @@ Since we have had the excellent result in Matlab group, while we hope improve th
   #Pipeline
 . Obtain geotag information(Done)
 * All the GPS position restored in the txt file, we just need to extract them.
-. Read images from the file and resize them(Done)
-* Original image is stored with high resolution form, which would be extremely time-consuming for creating mosaic. Therefore,we need to resize them first. 
+. Read images from the file(Done)
+* Original image is stored with high resolution form, which would be extremely time-consuming for creating mosaic. Therefore,we need to resize them.
 . Find each image's neighbour according to distance matrix(Done)
 * With neighbour's of each image, we can store images pairs index. 
 . Feature point extraction(Done)
-* For feature extraction, we use SIFT algorithm, which returns the feature points between one image pair.
+* For feature extraction, we will use SIFT algorithm, which returns the feature points between one image pair.
 . Match the descriptor and apply Ransac algorithm to remove outliers(Done)
 * After deriving feature point, we build descriptors to represent these feature points, matching descriptors between each image pair. Moreover, we will use Ransac method so as to remove the bad matching pairs. 
 . Find the homograph matrix between each image and reference image and apply these homograph matrix to each image to get wrapped image(Done)
@@ -16,7 +16,7 @@ Since we have had the excellent result in Matlab group, while we hope improve th
 . Use least squares algorithm to optimize the result(Not done yet)
 * Least squares is necessary for deriving perfect result, but it is hard to implement, especially in c++. While in Matlab version, we have great result with least squares. 
 . Stitch all images to whole mosaic (Not done yet)
-* The basic idea is that we construct the mosaic by stitching warped images. We are close to this, but some debugs happened inside Opencv class, we probably need more time to figure out the problem.
+* The basic idea is that we construct the mosaic by stitching wrapped images. We are close to this, but some debugs happened inside Opencv class, we probably need more time to figure out the problem.
 . Crop the foreground(the forest) automatically from the whole mosaic(Done)
 * Since the final result stored in the huge panorama, we would crop it according to its boundary. 
 
