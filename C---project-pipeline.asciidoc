@@ -1,6 +1,13 @@
 # Information about c++ project
 Since we have had the excellent result in Matlab group, while we hope improve the speed and reduce computation complexity, we create this c++ project, following the pipeline described as below.
-* * * * * * * * * * * * * * 
-1
-* * * * * * * * * * * * * * 
-2
+. Pipeline
+Obtain geotag information
+Read images from the file and resize them
+Find each image's neighbour according to distance matrix 
+Feature point extraction
+Match the descriptor and filtered by Ransac algorithm
+Find the homograph matrix between each image and reference image
+Apply these homograph matrix to each image to get wrapped image
+Use least squares algorithm to optimize the result
+Stitch all images to whole mosaic 
+Crop the foreground(the forest) from the whole mosaic
