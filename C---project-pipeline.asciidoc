@@ -4,9 +4,9 @@ Since we have had the excellent result in Matlab group, while we hope improve th
 . Obtain geotag information(Done)
 * All the GPS position restored in the txt file, we just need to extract them.
 . Read images from the file and resize them(Done)
-* Original image is stored in high resolution form, which would be extremely time-consuming for creating mosaic. Therefore,we need to resize them first. 
+* Original image is stored with high resolution form, which would be extremely time-consuming for creating mosaic. Therefore,we need to resize them first. 
 . Find each image's neighbour according to distance matrix(Done)
-* With neighbour's of each image, we can store images pairs. 
+* With neighbour's of each image, we can store images pairs index. 
 . Feature point extraction(Done)
 * For feature extraction, we will use SIFT algorithm, which returns the feature points between one image pair.
 . Match the descriptor and apply Ransac algorithm to remove outliers(Done)
