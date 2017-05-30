@@ -3,7 +3,7 @@ Once the [mosaic has been stitched](https://github.com/mattlas/Computer-Vision/w
 When you open the app, you will be presented with the Map View, showing the resulting mosaic. _If the image you see is the app logo, then the mosaic file was not found. Check the integrity of your file structure._
 ![temp image](http://andrewsforest.oregonstate.edu/sites/default/files/lter/data/map/2011base.jpg)
 # Settings
-In the Settings view you can choose which trees will be available from the species picker when creating or editing trees. You can also clear all tree data, which can solve errors when creating new trees. Be sure to export beforehand if there is any useful data recorded.
+In the Settings view you can choose which trees will be available from the species picker when creating or editing trees. You can also clear all tree data, which can solve errors when creating new trees. **Be sure to export beforehand if there is any useful data recorded.**
 # Statistics
 The Statistics view shows the height and species distributions for the tree list, as a histogram and a pie-chart respectively.
 # Export
