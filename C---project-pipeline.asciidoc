@@ -4,13 +4,17 @@ Since we have had the excellent result in Matlab group, while we hope improve th
 . Obtain geotag information(Done)
 * All the GPS position restored in the txt file, we just need to extract them.
 . Read images from the file(Done)
+* Reading all images from a folder.
+. Resize images(Not done yet)
 * Original image is stored with high resolution form, which would be extremely time-consuming for creating mosaic. Therefore,we need to resize them.
 . Find each image's neighbour according to distance matrix(Done)
 * With neighbour's of each image, we can store images pairs index. 
 . Feature point extraction(Done)
 * For feature extraction, we will use SIFT algorithm, which returns the feature points between one image pair.
+* A multi-threaded implementation is started for the extraction. If completed it lowers the execution time significantly.
 . Match the descriptor and apply Ransac algorithm to remove outliers(Done)
 * After deriving feature point, we build descriptors to represent these feature points, matching descriptors between each image pair. Moreover, we will use Ransac method so as to remove the bad matching pairs. 
+* This is however very slow right now and needs to be optimized.
 . Find the homograph matrix between each image and reference image and apply these homograph matrix to each image to get wrapped image(Done)
 * The Ransac result will return us a homograph matrix, which describes the transformation between image pairs. However, what we want to obtain is the homograph matrix between each image and reference image. To achieve that, we write a search algorithm to update each homograph matrix respect to reference one
 . Use least squares algorithm to optimize the result(Not done yet)
