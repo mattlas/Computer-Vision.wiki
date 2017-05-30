@@ -1,1 +1,1 @@
-Information about c++ project
+# Information about c++ project
