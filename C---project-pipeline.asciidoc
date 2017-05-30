@@ -16,7 +16,7 @@ Since we have had the excellent result in Matlab group, while we hope improve th
 . Use least squares algorithm to optimize the result(Not done yet)
 * Least squares is necessary for deriving perfect result, but it is hard to implement, especially in c++. While in Matlab version, we have great result with least squares. 
 . Stitch all images to whole mosaic (Not done yet)
-* The basic idea is that we construct the mosaic by stitching warpped images. We are close to this, but some debugs happened inside Opencv class, we probably need more time to figure out the problem.
+* The basic idea is that we construct the mosaic by stitching warped images. We are close to this, but some debugs happened inside Opencv class, we probably need more time to figure out the problem.
 . Crop the foreground(the forest) automatically from the whole mosaic(Done)
 * Since the final result stored in the huge panorama, we would crop it according to its boundary. 
 
